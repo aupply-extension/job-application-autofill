@@ -1,0 +1,26 @@
+name: Request career site coverage
+description: Share a public career site or employer portal that needs better Auto-fill coverage.
+title: "Career site request: "
+body:
+  - type: markdown
+    attributes:
+      value: "Issues are public. Share only public employer links and leave out personal information, resumes, credentials, and private application links."
+  - type: input
+    id: listing
+    attributes:
+      label: Employer career site or public job URL
+      placeholder: https://careers.example.com/jobs/123
+    validations:
+      required: true
+  - type: input
+    id: platform
+    attributes:
+      label: Platform name, if known
+      placeholder: Workday, Greenhouse, a custom form
+  - type: textarea
+    id: needs
+    attributes:
+      label: What would you like Auto-fill to handle?
+      description: Tell us which step or fields would be most useful.
+    validations:
+      required: true
